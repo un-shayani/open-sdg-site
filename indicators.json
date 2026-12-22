@@ -241,13 +241,13 @@
   },
   {
     "goal": {
-      "id": "3",
-      "title": "Ensure healthy lives and promote well-being for all at all ages",
+      "id": "",
+      "title": "",
       "indicators": [
         
         {
           "id": "3-1-1",
-          "title": "Maternal mortality ratio",
+          "title": "global_indicators.3-1-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-1-1/",
@@ -255,7 +255,7 @@
         },
         {
           "id": "3-1-2",
-          "title": "Proportion of births attended by skilled health personnel",
+          "title": "global_indicators.3-1-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-1-2/",
@@ -263,7 +263,7 @@
         },
         {
           "id": "3-2-1",
-          "title": "Under‐5 mortality rate",
+          "title": "global_indicators.3-2-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-2-1/",
@@ -271,7 +271,7 @@
         },
         {
           "id": "3-2-2",
-          "title": "Neonatal mortality rate",
+          "title": "global_indicators.3-2-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-2-2/",
@@ -279,7 +279,7 @@
         },
         {
           "id": "3-3-1",
-          "title": "Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",
+          "title": "global_indicators.3-3-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-3-1/",
@@ -287,7 +287,7 @@
         },
         {
           "id": "3-3-2",
-          "title": "Tuberculosis incidence per 100,000 population",
+          "title": "global_indicators.3-3-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-3-2/",
@@ -295,7 +295,7 @@
         },
         {
           "id": "3-3-3",
-          "title": "Malaria incidence per 1,000 population",
+          "title": "global_indicators.3-3-3-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-3-3/",
@@ -303,7 +303,7 @@
         },
         {
           "id": "3-3-4",
-          "title": "Hepatitis B incidence per 100,000 population",
+          "title": "global_indicators.3-3-4-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-3-4/",
@@ -311,7 +311,7 @@
         },
         {
           "id": "3-3-5",
-          "title": "Number of people requiring interventions against neglected tropical diseases",
+          "title": "global_indicators.3-3-5-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-3-5/",
@@ -319,7 +319,7 @@
         },
         {
           "id": "3-4-1",
-          "title": "Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",
+          "title": "global_indicators.3-4-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-4-1/",
@@ -327,7 +327,7 @@
         },
         {
           "id": "3-4-2",
-          "title": "Suicide mortality rate",
+          "title": "global_indicators.3-4-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-4-2/",
@@ -335,7 +335,7 @@
         },
         {
           "id": "3-5-1",
-          "title": "Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",
+          "title": "global_indicators.3-5-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-5-1/",
@@ -343,7 +343,7 @@
         },
         {
           "id": "3-5-2",
-          "title": "Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol",
+          "title": "global_indicators.3-5-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-5-2/",
@@ -351,7 +351,7 @@
         },
         {
           "id": "3-6-1",
-          "title": "Death rate due to road traffic injuries",
+          "title": "global_indicators.3-6-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-6-1/",
@@ -359,7 +359,7 @@
         },
         {
           "id": "3-7-1",
-          "title": "Proportion of women of reproductive age (aged 15–49 years) who have their need for family planning satisfied with modern methods",
+          "title": "global_indicators.3-7-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-7-1/",
@@ -367,7 +367,7 @@
         },
         {
           "id": "3-7-2",
-          "title": "Adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",
+          "title": "global_indicators.3-7-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-7-2/",
@@ -375,7 +375,7 @@
         },
         {
           "id": "3-8-1",
-          "title": "Coverage of essential health services",
+          "title": "global_indicators.3-8-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-8-1/",
@@ -383,7 +383,7 @@
         },
         {
           "id": "3-8-2",
-          "title": "Proportion of population with large household expenditures on health as a share of total household expenditure or income",
+          "title": "global_indicators.3-8-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-8-2/",
@@ -391,7 +391,7 @@
         },
         {
           "id": "3-9-1",
-          "title": "Mortality rate attributed to household and ambient air pollution",
+          "title": "global_indicators.3-9-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-9-1/",
@@ -399,7 +399,7 @@
         },
         {
           "id": "3-9-2",
-          "title": "Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",
+          "title": "global_indicators.3-9-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-9-2/",
@@ -407,7 +407,7 @@
         },
         {
           "id": "3-9-3",
-          "title": "Mortality rate attributed to unintentional poisoning",
+          "title": "global_indicators.3-9-3-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-9-3/",
@@ -415,7 +415,7 @@
         },
         {
           "id": "3-a-1",
-          "title": "Age-standardized prevalence of current tobacco use among persons aged 15 years and older",
+          "title": "global_indicators.3-a-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-a-1/",
@@ -423,7 +423,7 @@
         },
         {
           "id": "3-b-1",
-          "title": "Proportion of the target population covered by all vaccines included in their national programme",
+          "title": "global_indicators.3-b-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-b-1/",
@@ -431,7 +431,7 @@
         },
         {
           "id": "3-b-2",
-          "title": "Total net official development assistance to medical research and basic health sectors",
+          "title": "global_indicators.3-b-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-b-2/",
@@ -439,7 +439,7 @@
         },
         {
           "id": "3-b-3",
-          "title": "Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis",
+          "title": "global_indicators.3-b-3-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-b-3/",
@@ -447,7 +447,7 @@
         },
         {
           "id": "3-c-1",
-          "title": "Health worker density and distribution",
+          "title": "global_indicators.3-c-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-c-1/",
@@ -455,7 +455,7 @@
         },
         {
           "id": "3-d-1",
-          "title": "International Health Regulations (IHR) capacity and health emergency preparedness",
+          "title": "global_indicators.3-d-1-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-d-1/",
@@ -463,7 +463,7 @@
         },
         {
           "id": "3-d-2",
-          "title": "Percentage of bloodstream infections due to selected antimicrobial-resistant organisms",
+          "title": "global_indicators.3-d-2-title",
           "description": "",
           "keywords": "",
           "href": "/open-sdg-site/3-d-2/",
