@@ -101,8 +101,8 @@ frontpage_goals_grid:
 frontpage_introduction_banner:
   title: frontpage.intro_title
   description: frontpage.intro_body
-goal_image_base: https://un-shayani.github.io/open-sdg-site/assets/img/goals
-goal_image_extension: ''
+goal_image_base: '/open-sdg-site/assets/img/goals'
+goal_image_extension: 'png'
 goals_page:
   title: general.goals
   description: frontpage.instructions_shorter
